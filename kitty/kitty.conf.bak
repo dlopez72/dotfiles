@@ -1,0 +1,49 @@
+shell /usr/bin/fish
+
+kitty_mod ctrl+shift
+
+# BEGIN_KITTY_THEME
+# Catppuccin-Mocha
+include current-theme.conf
+# END_KITTY_THEME
+# background #000000
+
+# FONTS
+font_family JetBrains Mono
+bold_font auto
+italic_font auto
+bold_italic_fdirectoryont auto
+
+font_size 11
+
+background_opacity 0.85
+
+# LAYOUTS
+enabled_layouts tall,*
+
+# WINDOWS
+window_margin_width 7
+window_border_width 2pt
+
+single_window_margin_width 0
+# inactive_border_color #990000
+# active_border_color #FFFFFF
+
+#placement_strategy top-left
+#window_padding_width 0
+#window_margin_width 0
+
+# BACKGROUND
+# background_image ~/Pictures/nerv.png
+# background_image_layout cscaled
+
+cursor_trail 1
+cursor_trail_decay 0.1 0.4
+
+background_tint 0.70
+ # background_tint_gaps -10
+
+tab_bar_style powerline
+
+# MAPPINGS
+map F1 new_window_with_cwd
